@@ -1,0 +1,17 @@
+{
+    "name": "com.hlight.soct",
+    "version": "1.0.0",
+    "displayName": "Scriptable Object Creation Tool",
+    "description": "Editor tool for creating ScriptableObject assets without [CreateAssetMenu] — a batch-create window plus inline create/embed/delete buttons on every ScriptableObject field in the Inspector.",
+    "unity": "6000.0",
+    "type": "tool",
+    "keywords": [
+        "editor",
+        "scriptableobject",
+        "tool",
+        "workflow"
+    ],
+    "author": {
+        "name": "Hlight"
+    }
+}
